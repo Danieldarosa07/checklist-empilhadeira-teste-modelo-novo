@@ -1,0 +1,9 @@
+CHECKLIST EMPILHADEIRA — TESTE DE CALIGRAFIA ORIGINAL
+Base: ZIP enviado pelo usuário, versão individual 2.4.
+Alterações somente em index.html:
+- Marcações C e NC usam recortes manuscritos originais da fotografia.
+- Quatro observações exatas usam imagens manuscritas originais.
+- Textos sem amostra e NA continuam em tipografia comum; nenhuma caligrafia foi inventada.
+- Preservados modelo-base, campos, histórico local, backup JSON, exportação PNG e service worker.
+Cópia local de teste; nada foi enviado ao GitHub.
+Para reproduzir NA e frases livres exatamente, serão necessárias novas amostras manuscritas.
